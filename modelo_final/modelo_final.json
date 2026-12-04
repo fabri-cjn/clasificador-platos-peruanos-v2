@@ -1,0 +1,31 @@
+{
+  "modelo_final": "CNN",
+  "clases": [
+    "Anticucho",
+    "Arroz chaufa de pollo",
+    "Causa rellena",
+    "Cebiche de pescado",
+    "Lomo saltado con arroz"
+  ],
+  "img_size": 192,
+  "criterio": "mayor F1 macro en test",
+  "f1_macro_test": {
+    "Tradicional": 0.5837,
+    "CNN": 0.7952
+  },
+  "accuracy_test": {
+    "Tradicional": 0.5862,
+    "CNN": 0.7974
+  },
+  "p_valor_mcnemar": 4.802196531399105e-09,
+  "diferencia_significativa": true,
+  "datos": {
+    "imagenes": 1157,
+    "train": 809,
+    "val": 116,
+    "test": 232,
+    "fuentes": "Roboflow Universe, Wikimedia Commons y Openverse (Flickr y otros, licencias CC)"
+  },
+  "version_tensorflow": "2.21.0",
+  "version_keras": "3.13.2"
+}
