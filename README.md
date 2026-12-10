@@ -8,7 +8,7 @@ App de Streamlit del Proyecto PC3: sube una foto y la app muestra cuál de estos
 - Cebiche de pescado
 - Lomo saltado con arroz
 
-**App en línea:** _(pegar aquí el enlace de Streamlit Cloud)_
+**App en línea:** https://clasificador-platos-peruanos-v2-k33ymjojay4lqsgffu9jom.streamlit.app/
 
 ## Modelo
 Es una red neuronal convolucional (CNN) entrenada desde cero, con entrada de 192×192 px.
