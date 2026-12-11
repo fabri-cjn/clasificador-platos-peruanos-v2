@@ -1,0 +1,31 @@
+{
+  "modelo_final": "CNN",
+  "archivos": [
+    "modelo_cnn.keras",
+    "preprocesamiento.json"
+  ],
+  "clases": [
+    "Anticucho",
+    "Arroz chaufa de pollo",
+    "Causa rellena",
+    "Cebiche de pescado",
+    "Lomo saltado con arroz"
+  ],
+  "img_size": 192,
+  "como_usarlo": "Cargar con keras.models.load_model. Entrada: float32 (1, 192, 192, 3) con valores 0-255 (RGB, PIL LANCZOS estirando a cuadrado). La normalización está dentro del modelo.",
+  "descripcion": "CNN desde cero, 242,533 parámetros, entrada 192 px",
+  "f1_macro_test": {
+    "Tradicional": 0.7674710669349539,
+    "CNN": 0.8031760782243318
+  },
+  "accuracy_test": {
+    "Tradicional": 0.7700534759358288,
+    "CNN": 0.8074866310160428
+  },
+  "n_test": 187,
+  "criterio": "mayor F1 macro en test",
+  "diferencia_significativa": false,
+  "version_sklearn": "1.6.1",
+  "version_tensorflow": "2.21.0",
+  "version_keras": "3.13.2"
+}

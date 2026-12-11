@@ -1,0 +1,30 @@
+{
+  "img_size": 192,
+  "modo_redimension": "stretch",
+  "interpolacion": "LANCZOS",
+  "escala": "pixel/255, luego (x - media) / desviacion",
+  "media": [
+    0.6023169755935669,
+    0.5110823512077332,
+    0.40440717339515686
+  ],
+  "desviacion": [
+    0.27896833419799805,
+    0.29042091965675354,
+    0.30898818373680115
+  ],
+  "clases": [
+    "Anticucho",
+    "Arroz chaufa de pollo",
+    "Causa rellena",
+    "Cebiche de pescado",
+    "Lomo saltado con arroz"
+  ],
+  "semilla": 42,
+  "n_folds": 5,
+  "proporciones": "dataset original 70/10/20 estratificado por clase; imágenes nuevas solo en train/val (70:10), estratificado",
+  "imagenes_nuevas": 232,
+  "test": "reservado: no incluido en fase1_datos.npz",
+  "aumentacion": "solo train: volteo horizontal, giro ±12°, zoom 0.8-1.0, brillo/contraste/color ±20%",
+  "nota": "preprocesamiento de la CNN: 192 px; media y desviación de train a ese tamaño (el modelo tradicional usa el de fase1/)"
+}
