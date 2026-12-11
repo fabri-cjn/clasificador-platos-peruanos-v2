@@ -21,10 +21,3 @@ Desde la carpeta del proyecto, con el entorno `.venv`:
 
 Se abre en http://localhost:8501.
 
-## Publicar en Streamlit Community Cloud
-
-1. Sube la carpeta `app_streamlit/` a un repositorio de GitHub. Pesa unos 4 MB, así que el modelo cabe sin Git LFS.
-2. En https://share.streamlit.io elige *Create app*, el repositorio y `app_streamlit/app.py` como archivo principal.
-3. En *Advanced settings*, elige Python 3.11 o 3.12. Las dependencias se instalan desde `app_streamlit/requirements.txt`.
-
-Si se vuelve a ejecutar la Fase V y cambia el modelo final, hay que copiar de nuevo `salidas_v2/fase5/modelo_final/` a `app_streamlit/modelo/`.
