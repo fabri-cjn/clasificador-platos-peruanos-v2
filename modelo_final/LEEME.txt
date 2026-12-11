@@ -1,2 +1,0 @@
-Contenido de esta carpeta: copia de PC3_v2/modelo_final (generada por PC3_v2.ipynb, seccion 5.7):
-modelo_final.json, preprocesamiento.json y modelo_cnn.keras (CNN v2, entrada 192x192).
