@@ -1,8 +1,0 @@
-streamlit>=1.40
-numpy
-pandas
-altair
-pillow
-# Mismas versiones con las que se entrenó y guardó la CNN (modelo_final/modelo_final.json)
-tensorflow-cpu==2.21.0
-keras==3.13.2
